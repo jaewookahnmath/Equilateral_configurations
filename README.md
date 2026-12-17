@@ -2,7 +2,6 @@
 
 **Author:** Jaewook Ahn  
 **Preprint PDF:** [Download PDF](./preprint.pdf)  
-**Homepage:** [https://jaewookahnmath.github.io/homepage/](https://jaewookahnmath.github.io/homepage/)
 
 ## Abstract
 
