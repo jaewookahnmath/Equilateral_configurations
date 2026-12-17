@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this preprint, please cite it as below."
+title: "Equilateral configurations, arcs, and metric squares for general dissimilarities"
 authors:
-  - family-names: Ahn
-given-names: Jaewook
-title: Equilateral configurations, arcs, and metric squares for general dissimilarities
-version: 1.0.0
-date-released: 2026-12-17
-license: CC-BY-4.0
-abstract: A dissimilarity on a topological space $X$ is a continuous function
+  - family-names: "Ahn"
+given-names: "Jaewook"
+date-released: 2026-12-18
+version: "1.0.0"
+license: "CC-BY-4.0"
+abstract: "A dissimilarity on a topological space $X$ is a continuous function
 $\delta\colon X\times X\to\mathbb{R}$ vanishing exactly on the diagonal, not necessarily symmetric,
 nonnegative, or satisfying a triangle inequality.
 
@@ -22,4 +22,4 @@ Symmetric dissimilarities $\delta\ge 0$ on compact spaces are metrics up to a co
 some compatible metric on the circle has no metric square (four points with equal sides and equal
 diagonals), although such squares exist if cyclically ordered equilateral $4$-gons do not shrink to points.
 By contrast, every symmetric dissimilarity on a space containing $S^2$ or a nonplanar finite graph has a
-metric square, extending a theorem of Blagojevi\'c and Ziegler for $S^2$.
+metric square, extending a theorem of Blagojevi\'c and Ziegler for $S^2$."
