@@ -7,3 +7,4 @@ authors:
 date-released: 2026-12-18
 version: "1.0.1"
 license: "CC-BY-4.0"
+abstract: "Equilateral configurations, arcs, and metric squares for general dissimilarities"
