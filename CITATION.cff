@@ -3,7 +3,7 @@ message: "If you use this preprint, please cite it as below."
 title: "Equilateral configurations, arcs, and metric squares for general dissimilarities"
 authors:
   - family-names: "Ahn"
-given-names: "Jaewook"
+    given-names: "Jaewook"
 date-released: 2026-12-18
-version: "1.0.0"
+version: "1.0.1"
 license: "CC-BY-4.0"
